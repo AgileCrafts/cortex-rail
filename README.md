@@ -99,8 +99,8 @@ flowchart LR
 - **It finds the right note by meaning.** Before each message, the notes that matter are picked out and handed to the AI. You stop repeating yourself, and the AI stops re-reading everything.
 - **It works in any AI tool.** The same memory is there in the app and in Claude Code, Codex, OpenCode and the others used by themselves, also when the app is closed.
 - **It stays on your computer.** The search runs locally. Your notes are not sent anywhere to be searched.
-- **It knows when it might be wrong.** Notes about code that has since changed are marked, so the AI checks before trusting them.
-- **It tidies itself.** Old notes are put away automatically, so the working set stays small.
+- **It knows when it might be wrong.** A note that names something no longer in your project is marked "check this", so the AI looks before trusting it.
+- **It stays small.** Old notes are put away and reports of finished work move into searchable notes by themselves, word for word. What every AI starts with stays small, however long the project runs.
 - **You can see it.** Browse the notes as a list, or as a map of how they connect.
 
 More: [how the memory works, step by step](https://cortexrail.com/memory/).
@@ -117,7 +117,16 @@ Your main AI does every step until you pick another AI for a step. Planning is s
 
 <img src="docs/images/ais.webp" alt="The AIs and models screen in Cortex Rail: your main AI does every step, and any step can be given to another AI or model" />
 
-The app finds the AIs you have installed, lists every model each one offers, and never picks for you. Whichever ones you use, they follow the same rules and share the same memory, so a task planned by one can be built by another and checked by a third.
+The app finds the AIs you have installed, lists every model each one offers, and says how well each model suits a step. It can suggest a whole team, and changes nothing until you accept it. Whichever ones you use, they follow the same rules and share the same memory, so a task planned by one can be built by another and checked by a third.
+
+### Your own models too
+
+- **On your own computer.** The app looks at your memory and graphics card and marks each model Runs well, Runs, but slowly, or Too big for this computer. It downloads the one you pick, starts it when a step needs it, and puts it away when it is quiet. Models you already have in LM Studio or Ollama are used where they are.
+- **From a provider you have a key for.** OpenRouter, DeepSeek, Groq and many more, for Claude Code, Codex or OpenCode where the provider supports that tool. The key is kept only on your computer and never lands in your project.
+
+### AIs that look at what they build
+
+When a task changes something people see, the AIs that test and review get pictures of the page at computer and phone size. If no AI could look, the app says so.
 
 ### Your files, right there
 
