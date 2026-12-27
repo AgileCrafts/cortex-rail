@@ -107,7 +107,7 @@ More: [how the memory works, step by step](https://cortexrail.com/memory/).
 
 ### One chat that does the work
 
-Start work, approve a plan, check progress, answer the AI's questions, all from one chat, in plain words. Your AI works right there in the conversation: what it said, the steps it took, what it said next. Steps read "Looked at the task list" or "Ran the checks", never raw terminal text. When the AI needs you, "Your turn" says what to check and what each answer does.
+Almost everything the app does can be asked for in the chat, in your own words: start work, approve a plan, check progress, choose a model, add an AI. What leaves your computer, or cannot be brought back, waits for a press on a card. Your AI works right there in the conversation: what it said, the steps it took, what it said next. Steps read "Looked at the task list" or "Ran the checks", never raw terminal text. When the AI needs you, "Your turn" says what to check and what each answer does.
 
 <img src="docs/images/board.webp" alt="The board in Cortex Rail: the tasks of a project sorted into Not started, In progress, Stuck and Done" />
 
@@ -126,7 +126,7 @@ The app finds the AIs you have installed, lists every model each one offers, and
 
 ### AIs that look at what they build
 
-When a task changes something people see, the AIs that test and review get pictures of the page at computer and phone size. If no AI could look, the app says so.
+When a task changes something people see, the AIs open the page in a hidden browser and use it the way you would: they press, type and scroll, and see it at computer and phone size. A button that does nothing is found by the AI that checks the work. You can watch on the Preview screen, and if no AI could look, the app says so.
 
 ### Your files, right there
 
@@ -136,7 +136,19 @@ Open, change and save any file of the project inside the app. Notes and plans re
 
 ### Lower AI bills
 
-Each step loads only what it needs, not the whole history of the project. Long projects stay cheap to work on, and the board shows what the work has cost so far.
+Each step starts with only what it needs and knows where your project's files are, so the AI reads less. The board shows what the work has used so far.
+
+We measured it against Claude Code and Codex on their own, on 26 and 27 December 2026, with the same tasks on the same shop. Every task came out right both ways:
+
+| Project | Model | Tokens | Cost at list price |
+| :-- | :-- | :-- | :-- |
+| 90 files | Haiku | 44% fewer | 23% less |
+| 90 files | Sonnet | 24% fewer | 35% less |
+| 410 files | Haiku | 25% fewer | 15% less |
+| 410 files | Codex | 40% fewer | 16% less |
+| 20 files | Haiku | 13% more | 11% more |
+
+These are averages of two to four runs each way. Codex also finished in 42% less time; with Haiku the work takes a little longer. On a tiny project there is nothing to save.
 
 ### A plan sized to the project
 
